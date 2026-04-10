@@ -1,0 +1,33 @@
+# Build folders
+build/
+out/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Python / notebook
+__pycache__/
+*.ipynb_checkpoints/
+
+# Output data
+experiments/*.csv
+experiments/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
