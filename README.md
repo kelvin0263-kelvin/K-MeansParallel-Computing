@@ -1,5 +1,4 @@
-# Distributed and Parallel K-Means
-
+# Parallel K-Means Clustering
 This project compares several implementations of k-means clustering for numeric CSV datasets:
 
 - Serial C++ baseline
